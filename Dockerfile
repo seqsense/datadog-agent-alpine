@@ -1,4 +1,4 @@
-ARG ALPINE_VERSION=3.23
+ARG ALPINE_VERSION=3.25
 ARG GOLANG_VERSION=1.25
 
 # ===========================
