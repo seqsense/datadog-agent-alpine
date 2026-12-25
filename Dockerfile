@@ -258,7 +258,7 @@ ARG INTEGRATIONS_CORE="\
   system_core \
   system_swap"
 
-ARG DATADOG_INTEGRATIONS_CORE_VERSION=7.74.0
+ARG DATADOG_INTEGRATIONS_CORE_VERSION=7.87.0
 RUN apk add --virtual .build-deps \
     g++ \
     gcc \
